@@ -99,7 +99,8 @@ Traps that cost a render:
 A plain build shows everything, so the same source serves a paper; hidden content is drawn transparent, so every step keeps the final bounding box and the slide does not jump.
 The group form also hides what it puts on the `background` or `grouping` layer and nodes that carry their own `opacity`, where the key form does not.
 
-Build any of them with `examples/build.sh`, which generates the `standalone` wrapper in a scratch directory and leaves a PNG in `~/Documents/tmp`:
+Build any of them with `examples/build.sh`, which generates the `standalone` wrapper in a scratch directory and leaves a PNG in `~/Documents/tmp`.
+It needs [tectonic](https://tectonic-typesetting.github.io) and `pdftoppm` from poppler (`brew install tectonic poppler` on macOS):
 
 ```sh
 examples/build.sh linattn-parallel      # one figure
