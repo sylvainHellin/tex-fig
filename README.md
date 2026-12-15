@@ -100,7 +100,7 @@ A plain build shows everything, so the same source serves a paper; hidden conten
 The group form also hides what it puts on the `background` or `grouping` layer and nodes that carry their own `opacity`, where the key form does not.
 
 Build any of them with `examples/build.sh`, which generates the `standalone` wrapper in a scratch directory and leaves a PNG in `~/Documents/tmp`.
-It needs [tectonic](https://tectonic-typesetting.github.io) and `pdftoppm` from poppler (`brew install tectonic poppler` on macOS):
+It needs [tectonic](https://tectonic-typesetting.github.io) and `pdftoppm` from poppler: `brew install tectonic poppler` on macOS; on Debian or Ubuntu, `sudo apt install poppler-utils` and tectonic from its installer (`curl --proto '=https' --tlsv1.2 -fsSL https://drop-sh.fullyjustified.net | sh`, which leaves the binary in the current directory, to move onto the PATH):
 
 ```sh
 examples/build.sh linattn-parallel      # one figure
